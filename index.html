@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arisa Olivia Putri</title>
+<meta name="claude:search" content="A simple personal academic website for an electrical engineering lecturer, styled like a plain faculty homepage with a coloured top bar and white page. Visitors read a short bio with photo and contact details, research interests, teaching, education, service and a searchable publication list grouped by year. Its content loads from a separate data file so it can be edited from an admin panel.">
+<style>
+:root{--bar:#a51c30;--ink:#222;--mute:#666;--line:#ddd;--link:#1a4a8a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:15px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+a{color:var(--link)}a:hover{color:var(--bar)}
+h2{font-size:20px;margin:0 0 12px}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+a:focus-visible,input:focus-visible{outline:2px solid var(--bar);outline-offset:2px}
+.small{font-size:14px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--bar);color:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;min-height:58px}
+.brand{color:#fff;font-weight:700;font-size:20px;text-decoration:none}
+nav{display:flex;gap:2px;overflow-x:auto}
+nav a{flex:none;color:#fff;text-decoration:none;font-size:14px;padding:12px 9px;border-bottom:2px solid transparent}
+nav a:hover{color:#fff;border-bottom-color:#fff}
+@media(max-width:640px){header{position:static}}
+</style>
+<header><div class="wrap">
+<a class="brand" href="#about" id="brand">Arisa Olivia Putri</a>
+<nav aria-label="Sections"><a href="#about">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#service">Service</a></nav>
+</div></header>
+
+<style>
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:32px;padding-block:28px;border-bottom:1px solid var(--line)}
+.intro p{margin:0 0 12px}
+.photo{width:180px;height:auto;aspect-ratio:1;object-fit:cover;display:block;background:#eee}
+@media(max-width:600px){.intro{grid-template-columns:minmax(0,1fr)}.photo{width:140px;order:-1}}
+</style>
+<section id="about"><div class="wrap intro">
+<div><div id="bio"><p class="small">Loading…</p></div>
+<p id="contact"></p>
+<p id="links"></p>
+<p class="small" id="metrics"></p></div>
+<img class="photo" id="photo" alt="Arisa Olivia Putri">
+</div></section>
+
+<style>
+.sec{padding-block:24px;border-bottom:1px solid var(--line)}
+.sec ul{margin:0;padding-left:20px}.sec li{margin-bottom:6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+</style>
+<section class="sec" id="research"><div class="wrap"><h2>Research</h2><ul id="ri"></ul></div></section>
+
+<section class="sec" id="teaching"><div class="wrap cols">
+<div><h2>Teaching</h2><ul id="courses"></ul></div>
+<div><h2>Education</h2><ul id="edu"></ul>
+<h2 style="margin-top:20px" id="service">Service</h2><ul id="svc"></ul></div>
+</div></section>
+
+<style>
+.ptools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:6px}
+.ptools input{flex:1 1 240px;font:16px Arial,sans-serif;padding:8px 10px;border:1px solid #bbb;border-radius:3px;min-height:40px}
+.year{font-weight:700;font-size:17px;margin:20px 0 6px}
+.pub{margin:0 0 12px}
+.pub .t{color:var(--ink);text-decoration:none}.pub .t:hover{text-decoration:underline}
+.pub.first .t{font-weight:700}
+.pub .a,.pub .v{display:block}
+.pub .v{font-style:italic}
+</style>
+<section class="sec" id="publications"><div class="wrap">
+<h2>Publications</h2>
+<p class="small" id="seealso"></p>
+<div class="ptools"><input id="q" type="search" placeholder="Search title, author or venue" aria-label="Search publications"><span class="small" id="cnt"></span></div>
+<div id="pubs"></div>
+</div></section>
+
+<footer><div class="wrap small" style="padding-block:20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+<span id="copy">© Arisa Olivia Putri · Universitas Global Jakarta</span>
+<a href="https://hits.sh/arisaolivia-jgu-homepage/" aria-label="Visitor counter"><img alt="Visitors" height="20" src="https://hits.sh/arisaolivia-jgu-homepage.svg?label=Visitors&amp;color=a51c30" onerror="this.parentNode.remove()"></a>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^(https?:|mailto:|#|[\w./-]+$)/i.test(String(u||''))?esc(u):'#';
+const $=id=>document.getElementById(id);
+const li=a=>(a||[]).map(x=>`<li>${x}</li>`).join('');
+
+const draw=c=>{
+const pubs=(c.publications||[]).slice();
+const names=(c.my_names||[]).filter(Boolean).map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
+const me=names.length?new RegExp('\\b('+names.join('|')+')\\b'):null;
+const first=a=>me&&new RegExp('^('+names.join('|')+')\\b').test(String(a||'').trim());
+document.title=c.name||document.title;
+$('brand').textContent=c.name||'';
+$('photo').src=c.photo||'';
+$('bio').innerHTML=String(c.bio||'').split(/\n\s*\n/).filter(s=>s.trim()).map(p=>`<p>${esc(p.trim())}</p>`).join('');
+$('contact').innerHTML=(c.email?`Email: <a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`:'')+(c.appointment?`<br>Students: <a href="${safe(c.appointment)}">book an appointment</a>`:'');
+const L=(c.links||[]).map(l=>`<a href="${safe(l.url)}">${esc(l.label)}</a>`);
+$('links').innerHTML=L.join(', ');
+$('seealso').innerHTML=L.length?`See also ${L.join(', ')}.`:'';
+$('metrics').textContent=c.metrics||'';
+$('ri').innerHTML=li((c.research||[]).map(r=>`<b>${esc(r.topic)}:</b> ${esc(r.text)}`));
+$('courses').innerHTML=li((c.teaching||[]).map(esc));
+$('edu').innerHTML=li((c.education||[]).map(e=>`<b>${esc(e.degree)}</b>, ${esc(e.detail)}`));
+$('svc').innerHTML=li((c.service||[]).map(esc));
+$('copy').textContent=`© ${new Date().getFullYear()} ${c.name||''} · Universitas Global Jakarta`;
+
+const yr=p=>{const n=parseInt(p.year,10);return isNaN(n)?-1:n};
+pubs.sort((a,b)=>yr(b)-yr(a));
+const row=p=>`<p class="pub${first(p.authors)?' first':''}">${p.link?`<a class="t" href="${safe(p.link)}">${esc(p.title)}</a>`:`<span class="t">${esc(p.title)}</span>`}<span class="a">${me?esc(p.authors).replace(me,'<b>$1</b>'):esc(p.authors)}</span><span class="v">${esc(p.venue)}${p.cited?` <span class="small" style="font-style:normal">· cited by ${esc(p.cited)}</span>`:''}</span></p>`;
+const render=()=>{
+const q=$('q').value.trim().toLowerCase();
+const F=pubs.filter(p=>!q||[p.title,p.authors,p.venue].join(' ').toLowerCase().includes(q));
+const ys=[...new Set(F.map(p=>String(p.year||'Other')))];
+$('pubs').innerHTML=ys.map(y=>`<div class="year">${esc(y)}</div>`+F.filter(p=>String(p.year||'Other')===y).map(row).join('')).join('')||'<p>No matching publications.</p>';
+$('cnt').textContent=`${F.length} of ${pubs.length}`;
+};
+$('q').addEventListener('input',render);
+render();
+};
+
+fetch('content.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(draw)
+.catch(()=>{$('bio').innerHTML='<p class="small">Content could not be loaded.</p>'});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: website
+    label: Isi Website
+    type: file
+    path: content.json
+    fields:
+      - name: name
+        label: Nama
+        type: string
+      - name: photo
+        label: Foto profil
+        type: image
+      - name: bio
+        label: Bio (pisahkan paragraf dengan satu baris kosong)
+        type: text
+      - name: email
+        label: Email
+        type: string
+      - name: appointment
+        label: Link appointment mahasiswa
+        type: string
+      - name: metrics
+        label: Baris metrik sitasi
+        type: string
+      - name: links
+        label: Tautan profil (Scholar, Scopus, ORCID, dll.)
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: label
+            label: Nama tautan
+            type: string
+          - name: url
+            label: URL
+            type: string
+      - name: my_names
+        label: Variasi nama saya di daftar penulis (untuk cetak tebal)
+        type: string
+        list: true
+      - name: research
+        label: Research
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: topic
+            label: Topik
+            type: string
+          - name: text
+            label: Keterangan
+            type: text
+      - name: teaching
+        label: Mata kuliah
+        type: string
+        list: true
+      - name: education
+        label: Pendidikan
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: degree
+            label: Gelar
+            type: string
+          - name: detail
+            label: Keterangan
+            type: string
+      - name: service
+        label: Service
+        type: string
+        list: true
+      - name: publications
+        label: Publikasi
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: year
+            label: Tahun
+            type: string
+          - name: title
+            label: Judul
+            type: string
+          - name: authors
+            label: Penulis (contoh - AO Putri, S Wilyanti)
+            type: string
+          - name: venue
+            label: Jurnal / konferensi
+            type: string
+          - name: link
+            label: Link (DOI atau Google Scholar)
+            type: string
+          - name: cited
+            label: Jumlah sitasi (boleh kosong)
+            type: string

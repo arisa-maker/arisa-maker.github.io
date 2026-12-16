@@ -1,0 +1,393 @@
+{
+  "name": "Arisa Olivia Putri",
+  "photo": "images/photo.jpg",
+  "bio": "I am a lecturer in the Department of Electrical Engineering at Universitas Global Jakarta (Jakarta Global University), Indonesia. My work focuses on the Internet of Things, wireless communication systems and embedded sensing, from ESP32, RFID and LoRaWAN monitoring systems to wearable sensors for health and small renewable-energy prototypes built with students.\n\nI teach embedded systems, microprocessors, programming, cloud computing and research methods, and contribute to curriculum design, quality assurance and program accreditation.",
+  "email": "arisa@jgu.ac.id",
+  "appointment": "https://sites.google.com/jgu.ac.id/arisaolivia/appointment",
+  "links": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=2bhVJZwAAAAJ"
+    },
+    {
+      "label": "Scopus",
+      "url": "http://www.scopus.com/inward/authorDetails.url?authorID=57201853962&partnerID=MN8TOARS"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-9764-6101"
+    },
+    {
+      "label": "Web of Science",
+      "url": "https://www.webofscience.com/wos/author/record/JUV-0375-2023"
+    }
+  ],
+  "metrics": "Google Scholar: 125 citations, h-index 5 · Scopus h-index 3 · SINTA score 496.75",
+  "my_names": [
+    "AO Putri",
+    "A Olivia",
+    "A Putri"
+  ],
+  "research": [
+    {
+      "topic": "Internet of Things",
+      "text": "monitoring and automation systems on ESP32 and ESP8266, including fire and gas detection, smart metering, hydroponics, calibration and asset tracking."
+    },
+    {
+      "topic": "Wireless communication",
+      "text": "wireless sensor networks, LoRaWAN coverage and QoS, and VANET routing."
+    },
+    {
+      "topic": "Wearables and health sensing",
+      "text": "wearable sensors and smartwatches for healthcare, and electronic-nose sensing."
+    },
+    {
+      "topic": "Energy and power",
+      "text": "solar, wind and thermoelectric harvesting prototypes, buck converters and transformer diagnostics."
+    },
+    {
+      "topic": "Engineering education",
+      "text": "outcome-based curricula, capstone standards, accreditation and STEM community programs."
+    }
+  ],
+  "teaching": [
+    "Embedded Systems (Sistem Tertanam)",
+    "Microprocessor",
+    "Sensors and Actuators",
+    "Basic Programming (Python)",
+    "Cloud Computing",
+    "Engineering Economy",
+    "Research Method",
+    "Proposal Defence"
+  ],
+  "education": [
+    {
+      "degree": "Master of Information Technology",
+      "detail": "Management and Science University, Malaysia, 2017–2019. Full scholarship, SLAB Scheme MSU."
+    },
+    {
+      "degree": "Applied Bachelor (D-IV), Telecommunication Engineering",
+      "detail": "Department of Electrical Engineering, Politeknik Negeri Semarang (S.S.T.)."
+    }
+  ],
+  "service": [
+    "Internal quality audits and design of academic standards and SOPs.",
+    "Program accreditation under LAM Teknik.",
+    "Standardising Capstone Design Project policy across five engineering programs.",
+    "Community service: STEM robotics, solar energy and digital learning programs for schools and farmer groups."
+  ],
+  "publications": [
+    {
+      "year": "2026",
+      "title": "ROS-Based Hector SLAM Architecture for Autonomous Navigation of Industrial Automated Guided Vehicles",
+      "authors": "R Handoko, A Jaenul, BW Dionova, S Wilyanti, AO Putri",
+      "venue": "2026 FORTEI-International Conference on Electrical Engineering (FORTEI-ICEE)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:qUcmZB5y_30C",
+      "cited": ""
+    },
+    {
+      "year": "2026",
+      "title": "Digital Learning Transformation: Strategies and Interactive Tools to Enhance Student Engagement for Senior High School and Vocational School Teachers",
+      "authors": "H Zuhriyah, NA Istiqomah, RD Hertin, F Anjara, AA Hapsari, A Olivia, et al.",
+      "venue": "Journal of Global Community Service and Innovation 2 (01)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:dhFuZR0502QC",
+      "cited": ""
+    },
+    {
+      "year": "2026",
+      "title": "Analysis of Transformer Oil Degradation Using Dissolved Gas Analysis and Fuzzy-Based Diagnostic Assessment",
+      "authors": "T Husnaedi, S Wilyanti, A Putri",
+      "venue": "JMECS (Journal of Measurements, Electronics, Communications, and Systems)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:ZeXyd9-uunAC",
+      "cited": ""
+    },
+    {
+      "year": "2026",
+      "title": "Smart Home Electricity Meter Based on IoT with Bill Prediction Using Random Forest Algorithm",
+      "authors": "Muhtaredi, AO Putri, A Jaenul",
+      "venue": "Journal of Applied Information and Communication Technologies 12 (1), 78–81",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:QIV2ME_5wuYC",
+      "cited": ""
+    },
+    {
+      "year": "2026",
+      "title": "Alat Deteksi Kebakaran dan Kebocoran Gas dengan Notifikasi Telegram Menggunakan Mikrokontroler ESP-32",
+      "authors": "R Hidayat, S Wilyanti, L Prameswo, AO Putri, H Hamzah, BW Dionova",
+      "venue": "JITEL (Jurnal Ilmiah Telekomunikasi, Elektronika, dan Listrik Tenaga) 6 (1)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:mVmsd5A6BfQC",
+      "cited": ""
+    },
+    {
+      "year": "2026",
+      "title": "Optimalisasi Sistem Pertanian Modern Poktan Sosial 3 melalui Sistem Penyiraman Otomatis Berbasis Energi Surya",
+      "authors": "AO Putri, A Kurniawan, K Saputra, RW Santoso, A Ubaidillah, et al.",
+      "venue": "Jurnal Pengabdian Masyarakat (ABDIRA) 6 (1), 59–68",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:4TOpqqG69KYC",
+      "cited": ""
+    },
+    {
+      "year": "2025",
+      "title": "Smart Keyless Locker Design Using Face Recognition Technology Based on the Internet of Things Jakarta Global University Classroom",
+      "authors": "A Rahman, LP Pratama, BW Dianova, AO Putri, S Wilyanti, SN Saud",
+      "venue": "Journal of Global Engineering Research and Science 4 (2), 56–66",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:Wp0gIr-vW9MC",
+      "cited": "2"
+    },
+    {
+      "year": "2025",
+      "title": "Prototype for Measuring Local Gravitational Acceleration Using the Free-Fall Method for Calibration of Force Measuring Instruments",
+      "authors": "E Priyatna, AO Putri, A Jaenul, DJ Vresdian, S Wilyanti, LP Pratama",
+      "venue": "International Conference on Smart Green Technology in Electrical and Information Systems",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:4DMP91E08xMC",
+      "cited": ""
+    },
+    {
+      "year": "2025",
+      "title": "Development of a School Website for Information Services at TKIT Al-Hadits",
+      "authors": "F Anjara, A Jaenul, AO Putri, H Zuhriyah, N Listiana, SA Sudari, et al.",
+      "venue": "Journal of Global Community Service and Innovation 1 (01), 35–42",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:qxL8FJ1GzNcC",
+      "cited": "1"
+    },
+    {
+      "year": "2025",
+      "title": "Rancang Bangun Sistem Peringatan Persimpangan Jalan Kampung Padat Penduduk Menggunakan ESP8266",
+      "authors": "MW Maulana, LP Pratama, DJ Vresdian, M Manfaluthy, AO Putri, et al.",
+      "venue": "TELKA – Telekomunikasi, Elektronika, Komputasi dan Kontrol 11 (3), 399–410",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:_kc_bZDykSQC",
+      "cited": ""
+    },
+    {
+      "year": "2025",
+      "title": "Standard Calibration Tool Lending System with IoT Integrated Fingerprint Identification at PT Sentral Tehnologi Managemen",
+      "authors": "BS Pratama, S Wilyanti, BW Dionova, M Manfaluthy, AO Putri, LP Pratama",
+      "venue": "TELKA – Telekomunikasi, Elektronika, Komputasi dan Kontrol 11 (3), 374–388",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:YOwf2qJgpHMC",
+      "cited": ""
+    },
+    {
+      "year": "2025",
+      "title": "Performance Enhancement of 100WP Monocrystalline Solar Panel using Mirror Reflectors",
+      "authors": "BW Dionova, ID Rahmanda, AO Putri, H Eteruddin, LP Pratama, et al.",
+      "venue": "Jurnal Edukasi Elektro 9 (2), 149–158",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:Zph67rFs4hoC",
+      "cited": ""
+    },
+    {
+      "year": "2025",
+      "title": "Desain Synchronous Buck Converter dengan Metode Kontrol PID Menggunakan Matlab",
+      "authors": "SUD Elu, BW Dionova, D Junesco, AO Putri, A Jaenul, MN Abdulrazaq, et al.",
+      "venue": "Jurnal Fokus Elektroda: Energi Listrik, Telekomunikasi, Komputer",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:MXK_kJrjxJIC",
+      "cited": ""
+    },
+    {
+      "year": "2025",
+      "title": "Rancang Bangun Sistem Otomatis dan Monitoring Ruangan Dapur dari Kebakaran Berbasis Internet of Things",
+      "authors": "S Arifin, S Wilyanti, AO Putri",
+      "venue": "Jurnal Ilmiah Universitas Batanghari Jambi (JIUBJ) 25 (1), 1020–1032",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:8k81kl-MbHgC",
+      "cited": "2"
+    },
+    {
+      "year": "2025",
+      "title": "Pemantauan Termal Berbasis IoT untuk Peringatan Dini Hotspot pada Kubikel Tegangan Menengah (20 kV)",
+      "authors": "M Azhar, S Wilyanti, AO Putri",
+      "venue": "Electro Luceat 11 (2), 37–46",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:9ZlFYXVOiuMC",
+      "cited": "1"
+    },
+    {
+      "year": "2025",
+      "title": "Prototype Thermoelectric Micro Energy by Utilizing the Heat of a Sate Stove",
+      "authors": "E Sitopu, LP Pratama, M Manfaluthy, A Jaenul, BW Dionova, AO Putri, et al.",
+      "venue": "Majalah Ilmiah Teknologi Elektro 23 (2), 255",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:3fE2CSJIrl8C",
+      "cited": ""
+    },
+    {
+      "year": "2024",
+      "title": "Designing and Developing a Plastic Bottle Shredding Device with an RFID-Based Waste Management System at Jakarta Global University Campus",
+      "authors": "M Arlince, A Jaenul, AO Putri",
+      "venue": "International Journal of Engineering, Technology and Natural Sciences (UTY)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:UebtZRa9Y70C",
+      "cited": ""
+    },
+    {
+      "year": "2024",
+      "title": "Design of a Thermoelectric Generator for Battery Charging using Heat from a Steam Iron Base",
+      "authors": "D Sundari, M Manfaluthy, LP Pratama, BW Dionova, DJ Vresdian, et al.",
+      "venue": "Jurnal ELTIKOM: Jurnal Teknik Elektro, Teknologi Informasi dan Komputer 8 (2)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:Se3iqnhoufwC",
+      "cited": ""
+    },
+    {
+      "year": "2024",
+      "title": "Application of Horizontal Wind Turbines as Alternative Energy Harvester for Street Lighting",
+      "authors": "KK Sandi, A Jaenul, BW Dionova, H Eteruddin, D Junesco, AO Putri, et al.",
+      "venue": "Journal of Global Engineering Research and Science 3 (2), 34–41",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:kNdYIx-mwKoC",
+      "cited": ""
+    },
+    {
+      "year": "2024",
+      "title": "Prototype Secure Locker System Menggunakan RFID pada Laboratorium Universitas Global Jakarta",
+      "authors": "AO Putri, B Balamaru, A Jaenul, LP Pratama",
+      "venue": "Simetris: Jurnal Teknik Mesin, Elektro dan Ilmu Komputer 15 (2)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:M3ejUd6NZC8C",
+      "cited": ""
+    },
+    {
+      "year": "2024",
+      "title": "Implementasi Alat Detektor Freon dengan Menggunakan MQ-139 dan MQ-135 pada Cold Storage",
+      "authors": "JC Nugroho, DJ Vresdian, AO Putri, A Jaenul, S Wilyanti, LP Pratama",
+      "venue": "Jurnal Sistem Informasi dan Teknologi 6 (4)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:roLk4NBRz8UC",
+      "cited": ""
+    },
+    {
+      "year": "2024",
+      "title": "Rancang Bangun Sistem Monitoring dan Controlling Otomatis pada Hidroponik Hidayatullah Depok Berbasis Website",
+      "authors": "M Sari, AO Putri, LP Pratama",
+      "venue": "Jurnal Amplifier: Jurnal Ilmiah Bidang Teknik Elektro dan Komputer 14 (2)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:_FxGoFyzp5QC",
+      "cited": "1"
+    },
+    {
+      "year": "2024",
+      "title": "Prototype of Automatic Calibration System Based on IoT for Weights using Conveyor Scale",
+      "authors": "E Elida, AO Putri, D Nugraha, DJ Vresdian, M Manfaluthy, LP Pratama",
+      "venue": "2024 FORTEI-International Conference on Electrical Engineering (FORTEI-ICEE)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:0EnyYjriUFMC",
+      "cited": "2"
+    },
+    {
+      "year": "2024",
+      "title": "Analysis of LoRaWAN Network Signal Coverage and Quality Parameters in Real-Time: Case Study of Cikumpa River Water Quality Monitoring, Depok City",
+      "authors": "H Ariansa, LP Pratama, S Faizah, AO Putri, A Jaenul, BW Dionova, et al.",
+      "venue": "Teknika 13 (3), 403–411",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:LkGwnXOMwfcC",
+      "cited": "1"
+    },
+    {
+      "year": "2024",
+      "title": "Design and Simulation of Asynchronous Buck Converter using Fuzzy Logic Controller (FLC)",
+      "authors": "N Hutagalung, BW Dionova, A Jaenul, DJ Vresdian, AO Putri, et al.",
+      "venue": "Eksergi 20 (02), 29–36",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:W7OEmFMy1HYC",
+      "cited": "1"
+    },
+    {
+      "year": "2024",
+      "title": "Konsep Dasar Ilmu Komputer",
+      "authors": "D Ridhwanullah, A Hardiansyah, H Zalmadani, MA Irwansyah, et al.",
+      "venue": "Book · CV Rey Media Grafika",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:Y0pCki6q_DkC",
+      "cited": "1"
+    },
+    {
+      "year": "2024",
+      "title": "Evaluating Manual vs. IoT-Driven Automated Calibration Methods for Scale Weights",
+      "authors": "AO Putri, E Elida, D Nugraha",
+      "venue": "International Journal of Computer and Information System (IJCIS) 5 (03), 225–230",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:KlAtU1dfN6UC",
+      "cited": ""
+    },
+    {
+      "year": "2023",
+      "title": "Implementation of Motorcycle Security System Using Fingerprint R503",
+      "authors": "M Darusman, AO Putri, LP Pratama",
+      "venue": "Journal of Global Engineering Research and Science 2 (2), 79–85",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:ULOm3_A8WrAC",
+      "cited": ""
+    },
+    {
+      "year": "2023",
+      "title": "Edukasi Panel Surya sebagai Salah Satu Teknologi Energi Terbarukan untuk Pembelajaran di SMK Islam Said Na'um",
+      "authors": "A Jaenul, A Olivia, F Anjara, AR Pratama, MA Aryandi",
+      "venue": "Konferensi Nasional Pengabdian Masyarakat (KOPEMAS) 4 (1)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:zYLM7Y9cAGgC",
+      "cited": ""
+    },
+    {
+      "year": "2023",
+      "title": "Pelatihan Robotik Berbasis STEM sebagai Alat Bantu Peningkatan Kemampuan Kognitif Sekolah Dasar Islam Terpadu (SDIT) Bukhari Muslim",
+      "authors": "AO Putri, A Jaenul, F Anjara, ZM Antono",
+      "venue": "Konferensi Nasional Pengabdian Masyarakat (KOPEMAS) 2023 4, 104–109",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:Tyk-4Ss8FVUC",
+      "cited": "1"
+    },
+    {
+      "year": "2023",
+      "title": "Rancang Bangun Sistem Smart Parking Kampus Jakarta Global University dengan Monitoring via Aplikasi JGU-Parking",
+      "authors": "M Muhammad",
+      "venue": "Prosiding Seminar Nasional Sains dan Teknologi 13 (1), 348–364",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:ufrVoPGSRksC",
+      "cited": "2"
+    },
+    {
+      "year": "2023",
+      "title": "Evaluation Performance and Routing on VANET Architecture: A Narrative Review",
+      "authors": "LP Pratama, D Andriyani, AO Putri, AA Hapsari, DJ Vresdian, et al.",
+      "venue": "International Conference on Emerging Trends and Technologies on Intelligent Systems",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:UeHWp8X0CEIC",
+      "cited": "4"
+    },
+    {
+      "year": "2022",
+      "title": "Pengaruh Pembebanan dan Pengaturan Kecepatan Motor BLDC 1 kW pada Sepeda Motor Listrik",
+      "authors": "M Ikhsan, B Widi, S Wilyanti, A Olivia, S Faizah, A Pangestu",
+      "venue": "Jurnal Edukasi Elektro 6 (2), 149–156",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:9yKSN-GCB0IC",
+      "cited": "20"
+    },
+    {
+      "year": "2022",
+      "title": "Prototype Sistem Monitoring dan Controlling Budidaya Microgreen dengan Menggunakan Website Berbasis Internet of Things (IoT)",
+      "authors": "S Saputra, A Jaenul, A Olivia",
+      "venue": "Jurnal Media Elektro, 178–188",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:qjMakFHDy7sC",
+      "cited": "9"
+    },
+    {
+      "year": "2021",
+      "title": "Reliability and Validity Analysis of Smartwatches Use for Healthcare",
+      "authors": "AO Putri, MAM Ali, AA Almisreb",
+      "venue": "Periodicals of Engineering and Natural Sciences 9, 82–89",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:d1gkVwhDpl0C",
+      "cited": "17"
+    },
+    {
+      "year": "2021",
+      "title": "Perancangan Parking Gate Pass System (PGPS) Berbasis Radio Frequency Identification (RFID)",
+      "authors": "A Jaenul, S Wilyanti, A Olivia",
+      "venue": "Prosiding Seminar Nasional Teknik (SENASTIKA 2021)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:2osOgNQ5qMEC",
+      "cited": ""
+    },
+    {
+      "year": "2018",
+      "title": "Wearable Sensor and Internet of Things Technology for Better Medical Science: A Review",
+      "authors": "AO Putri, MA Ali, M Saad, SS Hidayat",
+      "venue": "International Journal of Engineering & Technology 7 (4.11), 1–4",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:u5HHmVD_uO8C",
+      "cited": "36"
+    },
+    {
+      "year": "2017",
+      "title": "Comparative Analysis of Star Topology and Multihop Topology Outdoor Propagation Based on Quality of Service (QoS) of Wireless Sensor Network (WSN)",
+      "authors": "S Pramono, AO Putri, E Warsito, SB Basuki",
+      "venue": "2017 IEEE International Conference on Communication, Networks and Satellite (Comnetsat)",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:u-x6o8ySG0sC",
+      "cited": "24"
+    },
+    {
+      "year": "Other",
+      "title": "Peningkatan Keterampilan Penggunaan Tableau untuk Bisnis Intelegensi pada Siswa Manajemen Perkantoran dan Layanan Bisnis SMK Wira Buana",
+      "authors": "F Anjara, S Salsabil, R Ekawati, A Jaenul, AO Putri, DA Sukmaputra, et al.",
+      "venue": "Community service",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:IWHjjKOFINEC",
+      "cited": ""
+    }
+  ]
+}
