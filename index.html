@@ -31,7 +31,7 @@ nav a:hover{color:#fff;border-bottom-color:#fff}
 </style>
 <header><div class="wrap">
 <a class="brand" href="#about" id="brand">Arisa Olivia Putri</a>
-<nav aria-label="Sections"><a href="#about">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#notes">Lecture notes</a><a href="#labs">Virtual Lab</a><a href="#office">Office hours</a></nav>
+<nav aria-label="Sections"><a href="#about">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="teaching.html">Teaching</a><a href="#office">Office hours</a></nav>
 </div></header>
 
 <style>
@@ -55,10 +55,9 @@ nav a:hover{color:#fff;border-bottom-color:#fff}
 </style>
 <section class="sec" id="research"><div class="wrap"><h2>Research</h2><ul id="ri"></ul></div></section>
 
-<section class="sec" id="teaching"><div class="wrap cols">
-<div><h2>Teaching</h2><ul id="courses"></ul></div>
-<div><h2>Education</h2><ul id="edu"></ul>
-<h2 style="margin-top:20px" id="service">Service</h2><ul id="svc"></ul></div>
+<section class="sec" id="education"><div class="wrap cols">
+<div><h2>Education</h2><ul id="edu"></ul></div>
+<div><h2 id="service">Service</h2><ul id="svc"></ul></div>
 </div></section>
 
 <style>
@@ -78,16 +77,7 @@ nav a:hover{color:#fff;border-bottom-color:#fff}
 <div id="pubs"></div>
 </div></section>
 
-<style>
-.course{margin:0 0 14px}
-.course b{display:block}
-.booking{width:100%;height:640px;border:1px solid var(--line);margin-top:12px;background:#fafafa}
-</style>
-<section class="sec" id="notes"><div class="wrap"><h2>Lecture notes</h2><div id="ln"></div></div></section>
-
-<style>.lab{margin:0 0 14px}.lab .d{display:block;color:var(--mute);font-size:14px}</style>
-<section class="sec" id="labs" hidden><div class="wrap"><h2>Virtual Lab</h2><div id="lb"></div></div></section>
-
+<style>.booking{width:100%;height:640px;border:1px solid var(--line);margin-top:12px;background:#fafafa}</style>
 <section class="sec" id="office"><div class="wrap"><h2>Office hours</h2><p id="oh"></p><div id="book"></div></div></section>
 
 <footer><div class="wrap small" style="padding-block:20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
@@ -99,7 +89,8 @@ nav a:hover{color:#fff;border-bottom-color:#fff}
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safe=u=>{u=String(u||'').trim();return /^(https?:|mailto:|#)/i.test(u)||!/:/.test(u)?esc(u):'#'};
-const $=id=>document.getElementById(id);
+const nil={set innerHTML(v){},set textContent(v){},set hidden(v){},set src(v){},value:'',addEventListener(){}};
+const $=id=>document.getElementById(id)||nil;
 const li=a=>(a||[]).map(x=>`<li>${x}</li>`).join('');
 
 const draw=c=>{
@@ -107,7 +98,7 @@ const pubs=(c.publications||[]).slice();
 const names=(c.my_names||[]).filter(Boolean).map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
 const me=names.length?new RegExp('\\b('+names.join('|')+')\\b'):null;
 const first=a=>me&&new RegExp('^('+names.join('|')+')\\b').test(String(a||'').trim());
-document.title=c.name||document.title;
+document.title=(document.body.dataset.page?document.body.dataset.page+" · ":"")+(c.name||"");
 $('brand').textContent=c.name||'';
 $('photo').src=c.photo||'';
 $('bio').innerHTML=String(c.bio||'').split(/\n\s*\n/).filter(s=>s.trim()).map(p=>`<p>${esc(p.trim())}</p>`).join('');
@@ -123,7 +114,7 @@ $('svc').innerHTML=li((c.service||[]).map(esc));
 $('ln').innerHTML=(c.lecture_notes||[]).map(k=>`<div class="course"><b>${esc(k.course)}</b><ul>${(k.notes||[]).map(n=>{const u=n.file||n.link;return `<li>${u?`<a href="${safe(u)}">${esc(n.title)}</a>`:esc(n.title)}</li>`}).join('')}</ul></div>`).join('')||'<p class="small">Coming soon.</p>';
 const LB=c.lab_simulations||[];
 $('labs').hidden=!LB.length;
-document.querySelector('nav a[href="#labs"]').hidden=!LB.length;
+
 $('lb').innerHTML=LB.map(x=>{const u=x.file||x.link;return `<p class="lab">${u?`<a href="${safe(u)}"><b>${esc(x.title)}</b></a>`:`<b>${esc(x.title)}</b>`}${x.course?` <span class="small">· ${esc(x.course)}</span>`:''}${x.description?`<span class="d">${esc(x.description)}</span>`:''}</p>`}).join('');
 $('oh').textContent=c.office_hours||'';
 const bu=String(c.booking_url||'').match(/https:\/\/(calendar\.google\.com|calendar\.app\.google)\/[^"'\s<>]+/);
