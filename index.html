@@ -31,7 +31,7 @@ nav a:hover{color:#fff;border-bottom-color:#fff}
 </style>
 <header><div class="wrap">
 <a class="brand" href="#about" id="brand">Arisa Olivia Putri</a>
-<nav aria-label="Sections"><a href="#about">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#service">Service</a></nav>
+<nav aria-label="Sections"><a href="#about">Home</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#notes">Lecture notes</a><a href="#labs">Lab simulations</a><a href="#office">Office hours</a></nav>
 </div></header>
 
 <style>
@@ -78,6 +78,18 @@ nav a:hover{color:#fff;border-bottom-color:#fff}
 <div id="pubs"></div>
 </div></section>
 
+<style>
+.course{margin:0 0 14px}
+.course b{display:block}
+.booking{width:100%;height:640px;border:1px solid var(--line);margin-top:12px;background:#fafafa}
+</style>
+<section class="sec" id="notes"><div class="wrap"><h2>Lecture notes</h2><div id="ln"></div></div></section>
+
+<style>.lab{margin:0 0 14px}.lab .d{display:block;color:var(--mute);font-size:14px}</style>
+<section class="sec" id="labs" hidden><div class="wrap"><h2>Lab simulations</h2><div id="lb"></div></div></section>
+
+<section class="sec" id="office"><div class="wrap"><h2>Office hours</h2><p id="oh"></p><div id="book"></div></div></section>
+
 <footer><div class="wrap small" style="padding-block:20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
 <span id="copy">© Arisa Olivia Putri · Universitas Global Jakarta</span>
 <a href="https://hits.sh/arisaolivia-jgu-homepage/" aria-label="Visitor counter"><img alt="Visitors" height="20" src="https://hits.sh/arisaolivia-jgu-homepage.svg?label=Visitors&amp;color=a51c30" onerror="this.parentNode.remove()"></a>
@@ -86,7 +98,7 @@ nav a:hover{color:#fff;border-bottom-color:#fff}
 <script>
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const safe=u=>/^(https?:|mailto:|#|[\w./-]+$)/i.test(String(u||''))?esc(u):'#';
+const safe=u=>{u=String(u||'').trim();return /^(https?:|mailto:|#)/i.test(u)||!/:/.test(u)?esc(u):'#'};
 const $=id=>document.getElementById(id);
 const li=a=>(a||[]).map(x=>`<li>${x}</li>`).join('');
 
@@ -99,7 +111,7 @@ document.title=c.name||document.title;
 $('brand').textContent=c.name||'';
 $('photo').src=c.photo||'';
 $('bio').innerHTML=String(c.bio||'').split(/\n\s*\n/).filter(s=>s.trim()).map(p=>`<p>${esc(p.trim())}</p>`).join('');
-$('contact').innerHTML=(c.email?`Email: <a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`:'')+(c.appointment?`<br>Students: <a href="${safe(c.appointment)}">book an appointment</a>`:'');
+$('contact').innerHTML=(c.email?`Email: <a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`:'')+(c.booking_url||c.office_hours?`<br>Students: <a href="#office">book an appointment</a>`:'');
 const L=(c.links||[]).map(l=>`<a href="${safe(l.url)}">${esc(l.label)}</a>`);
 $('links').innerHTML=L.join(', ');
 $('seealso').innerHTML=L.length?`See also ${L.join(', ')}.`:'';
@@ -108,6 +120,14 @@ $('ri').innerHTML=li((c.research||[]).map(r=>`<b>${esc(r.topic)}:</b> ${esc(r.te
 $('courses').innerHTML=li((c.teaching||[]).map(esc));
 $('edu').innerHTML=li((c.education||[]).map(e=>`<b>${esc(e.degree)}</b>, ${esc(e.detail)}`));
 $('svc').innerHTML=li((c.service||[]).map(esc));
+$('ln').innerHTML=(c.lecture_notes||[]).map(k=>`<div class="course"><b>${esc(k.course)}</b><ul>${(k.notes||[]).map(n=>{const u=n.file||n.link;return `<li>${u?`<a href="${safe(u)}">${esc(n.title)}</a>`:esc(n.title)}</li>`}).join('')}</ul></div>`).join('')||'<p class="small">Coming soon.</p>';
+const LB=c.lab_simulations||[];
+$('labs').hidden=!LB.length;
+document.querySelector('nav a[href="#labs"]').hidden=!LB.length;
+$('lb').innerHTML=LB.map(x=>{const u=x.file||x.link;return `<p class="lab">${u?`<a href="${safe(u)}"><b>${esc(x.title)}</b></a>`:`<b>${esc(x.title)}</b>`}${x.course?` <span class="small">· ${esc(x.course)}</span>`:''}${x.description?`<span class="d">${esc(x.description)}</span>`:''}</p>`}).join('');
+$('oh').textContent=c.office_hours||'';
+const bu=String(c.booking_url||'').match(/https:\/\/(calendar\.google\.com|calendar\.app\.google)\/[^"'\s<>]+/);
+$('book').innerHTML=bu?`<iframe class="booking" src="${esc((u=>/calendar\.google\.com/.test(u)&&!/gv=true/.test(u)?u+(u.includes('?')?'&':'?')+'gv=true':u)(bu[0].replace(/&amp;/g,'&')))}" title="Appointment booking" loading="lazy"></iframe>`:(c.email?`<p class="small">To book, email <a href="mailto:${esc(c.email)}">${esc(c.email)}</a>.</p>`:'');
 $('copy').textContent=`© ${new Date().getFullYear()} ${c.name||''} · Universitas Global Jakarta`;
 
 const yr=p=>{const n=parseInt(p.year,10);return isNaN(n)?-1:n};

@@ -3,7 +3,7 @@
   "photo": "images/photo.jpg",
   "bio": "I am a lecturer in the Department of Electrical Engineering at Universitas Global Jakarta (Jakarta Global University), Indonesia. My work focuses on the Internet of Things, wireless communication systems and embedded sensing, from ESP32, RFID and LoRaWAN monitoring systems to wearable sensors for health and small renewable-energy prototypes built with students.\n\nI teach embedded systems, microprocessors, programming, cloud computing and research methods, and contribute to curriculum design, quality assurance and program accreditation.",
   "email": "arisa@jgu.ac.id",
-  "appointment": "https://sites.google.com/jgu.ac.id/arisaolivia/appointment",
+  "appointment": "",
   "links": [
     {
       "label": "Google Scholar",
@@ -388,6 +388,104 @@
       "venue": "Community service",
       "link": "https://scholar.google.com/citations?view_op=view_citation&user=2bhVJZwAAAAJ&citation_for_view=2bhVJZwAAAAJ:IWHjjKOFINEC",
       "cited": ""
+    }
+  ],
+  "office_hours": "Office hours are Monday to Friday, 9 am – 5 pm. Please book an appointment first using the calendar below, or email me to request a specific time.",
+  "booking_url": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ1UZSBES339GRs4AzbJeYx8IlcHCQiNnBVDjUHGGlpgrGGZWYceEJYCnAaSLIleqr6nQBUJDMiU?gv=true",
+  "lecture_notes": [
+    {
+      "course": "Microprocessor",
+      "notes": [
+        {
+          "title": "MUX/MOV",
+          "link": "https://sites.google.com/jgu.ac.id/arisaolivia/teaching/microprocessor/muxmov",
+          "file": ""
+        },
+        {
+          "title": "Logical Instruction",
+          "link": "https://sites.google.com/jgu.ac.id/arisaolivia/teaching/microprocessor/logical-instruction",
+          "file": ""
+        }
+      ]
+    },
+    {
+      "course": "Embedded Systems (Sistem Tertanam)",
+      "notes": [
+        {
+          "title": "Course page",
+          "link": "https://sites.google.com/jgu.ac.id/arisaolivia/teaching/sistem-tertanam",
+          "file": ""
+        }
+      ]
+    },
+    {
+      "course": "Basic Programming 2025/2026",
+      "notes": [
+        {
+          "title": "Course page",
+          "link": "https://sites.google.com/jgu.ac.id/arisaolivia/teaching/basic-programming-20252026",
+          "file": ""
+        }
+      ]
+    },
+    {
+      "course": "Cloud Computing",
+      "notes": [
+        {
+          "title": "Course page",
+          "link": "https://sites.google.com/jgu.ac.id/arisaolivia/teaching/cloud-computing",
+          "file": ""
+        }
+      ]
+    },
+    {
+      "course": "Engineering Economy",
+      "notes": [
+        {
+          "title": "Course page",
+          "link": "https://sites.google.com/jgu.ac.id/arisaolivia/teaching/engineering-economy",
+          "file": ""
+        }
+      ]
+    },
+    {
+      "course": "Research Method",
+      "notes": [
+        {
+          "title": "Course page",
+          "link": "https://sites.google.com/jgu.ac.id/arisaolivia/teaching/research-method",
+          "file": ""
+        }
+      ]
+    },
+    {
+      "course": "Proposal Defence",
+      "notes": [
+        {
+          "title": "Course page",
+          "link": "https://sites.google.com/jgu.ac.id/arisaolivia/teaching/proposal-defence",
+          "file": ""
+        }
+      ]
+    },
+    {
+      "course": "Microsoft Office Resources",
+      "notes": [
+        {
+          "title": "Resources page",
+          "link": "https://sites.google.com/jgu.ac.id/arisaolivia/teaching/microsoft-office-resources",
+          "file": ""
+        }
+      ]
+    }
+  ],
+  "lab_simulations": [
+    {
+      "title": "Arisa Lab · Virtual Lab 3D",
+      "course": "Cloud Computing, Dasar Pemrograman, Struktur Data & Algoritma, Jaringan Komputer, Kecerdasan Buatan",
+      "description": "A 3D virtual lab building where each course is a division: learn with a virtual teacher, answer quizzes, and do hands-on practicals such as a simulated cloud console, router and switch CLI, and data structure and AI workbenches. Runs in the browser, no installation.",
+      "link": "https://arisa-maker.github.io/arisa-lab/",
+      "file": ""
     }
   ]
 }

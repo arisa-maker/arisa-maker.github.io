@@ -1,6 +1,6 @@
 media:
-  input: images
-  output: images
+  input: uploads
+  output: uploads
 
 content:
   - name: website
@@ -20,9 +20,12 @@ content:
       - name: email
         label: Email
         type: string
-      - name: appointment
-        label: Link appointment mahasiswa
-        type: string
+      - name: office_hours
+        label: Keterangan office hours
+        type: text
+      - name: booking_url
+        label: Link Google Calendar appointment (tempel kode embed atau link)
+        type: text
       - name: metrics
         label: Baris metrik sitasi
         type: string
@@ -74,6 +77,51 @@ content:
         label: Service
         type: string
         list: true
+      - name: lecture_notes
+        label: Lecture notes
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: course
+            label: Mata kuliah
+            type: string
+          - name: notes
+            label: Materi
+            type: object
+            list:
+              collapsible: true
+            fields:
+              - name: title
+                label: Judul materi
+                type: string
+              - name: link
+                label: Link (Google Drive, YouTube, dll.) - boleh kosong jika unggah file
+                type: string
+              - name: file
+                label: Atau unggah file (PDF/PPT)
+                type: file
+      - name: lab_simulations
+        label: Lab simulations
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: title
+            label: Judul simulasi
+            type: string
+          - name: course
+            label: Mata kuliah
+            type: string
+          - name: description
+            label: Deskripsi singkat
+            type: text
+          - name: link
+            label: Link simulasi (mis. Tinkercad, Wokwi, Falstad, GitHub Pages)
+            type: string
+          - name: file
+            label: Atau unggah file simulasi (mis. .html)
+            type: file
       - name: publications
         label: Publikasi
         type: object
