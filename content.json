@@ -79,19 +79,6 @@
   ],
   "lecture_notes": [
     {
-      "course": "Microprocessor",
-      "notes": [
-        {
-          "title": "MUX/MOV",
-          "link": "https://sites.google.com/jgu.ac.id/arisaolivia/teaching/microprocessor/muxmov"
-        },
-        {
-          "title": "Logical Instruction",
-          "link": "https://sites.google.com/jgu.ac.id/arisaolivia/teaching/microprocessor/logical-instruction"
-        }
-      ]
-    },
-    {
       "course": "Basic Programming 2025/2026",
       "notes": [
         {
