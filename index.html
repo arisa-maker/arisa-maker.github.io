@@ -62,7 +62,9 @@ nav a:hover{color:#fff;border-bottom-color:#fff}
 
 <style>
 .ptools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:6px}
-.ptools input{flex:1 1 240px;font:16px Arial,sans-serif;padding:8px 10px;border:1px solid #bbb;border-radius:3px;min-height:40px}
+.ptools input[type=search]{flex:1 1 240px;font:16px Arial,sans-serif;padding:8px 10px;border:1px solid #bbb;border-radius:3px;min-height:40px}
+#pstat{margin:0 0 10px}.ptools input[type=checkbox]{width:18px;height:18px;margin:0;accent-color:var(--bar)}#pstat b{color:var(--bar)}
+.ptools label{white-space:nowrap;display:flex;align-items:center;gap:6px;min-height:40px;cursor:pointer}
 .year{font-weight:700;font-size:17px;margin:20px 0 6px}
 .pub{margin:0 0 12px}
 .pub .t{color:var(--ink);text-decoration:none}.pub .t:hover{text-decoration:underline}
@@ -73,7 +75,8 @@ nav a:hover{color:#fff;border-bottom-color:#fff}
 <section class="sec" id="publications"><div class="wrap">
 <h2>Publications</h2>
 <p class="small" id="seealso"></p>
-<div class="ptools"><input id="q" type="search" placeholder="Search title, author or venue" aria-label="Search publications"><span class="small" id="cnt"></span></div>
+<p id="pstat"></p>
+<div class="ptools"><input id="q" type="search" placeholder="Search title, author or venue" aria-label="Search publications"><label class="small"><input type="checkbox" id="fa"> First author only</label><span class="small" id="cnt"></span></div>
 <div id="pubs"></div>
 </div></section>
 
@@ -126,12 +129,15 @@ pubs.sort((a,b)=>yr(b)-yr(a));
 const row=p=>`<p class="pub${first(p.authors)?' first':''}">${p.link?`<a class="t" href="${safe(p.link)}">${esc(p.title)}</a>`:`<span class="t">${esc(p.title)}</span>`}<span class="a">${me?esc(p.authors).replace(me,'<b>$1</b>'):esc(p.authors)}</span><span class="v">${esc(p.venue)}${p.cited?` <span class="small" style="font-style:normal">· cited by ${esc(p.cited)}</span>`:''}</span></p>`;
 const render=()=>{
 const q=$('q').value.trim().toLowerCase();
-const F=pubs.filter(p=>!q||[p.title,p.authors,p.venue].join(' ').toLowerCase().includes(q));
+const fo=$('fa').checked;
+const F=pubs.filter(p=>(!fo||first(p.authors))&&(!q||[p.title,p.authors,p.venue].join(' ').toLowerCase().includes(q)));
 const ys=[...new Set(F.map(p=>String(p.year||'Other')))];
 $('pubs').innerHTML=ys.map(y=>`<div class="year">${esc(y)}</div>`+F.filter(p=>String(p.year||'Other')===y).map(row).join('')).join('')||'<p>No matching publications.</p>';
 $('cnt').textContent=`${F.length} of ${pubs.length}`;
 };
-$('q').addEventListener('input',render);
+const nF=pubs.filter(p=>first(p.authors)).length;
+$('pstat').innerHTML=`<b>${pubs.length}</b> publications · <b>${nF}</b> as first author <span class="small">(shown in bold)</span>`;
+$('q').addEventListener('input',render);$('fa').addEventListener('change',render);
 render();
 };
 
