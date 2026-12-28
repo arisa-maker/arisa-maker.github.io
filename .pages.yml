@@ -146,3 +146,18 @@ content:
           - name: cited
             label: Jumlah sitasi (boleh kosong)
             type: string
+  - name: courses
+    label: Halaman Mata Kuliah
+    type: collection
+    path: courses
+    filename: "{primary}.md"
+    view:
+      fields: [title]
+    fields:
+      - name: title
+        label: Judul halaman
+        type: string
+        required: true
+      - name: body
+        label: Isi halaman
+        type: rich-text
