@@ -71,6 +71,15 @@
   ],
   "lecture_notes": [
     {
+      "course": "Machine Learning",
+      "notes": [
+        {
+          "title": "Video lessons",
+          "link": "machine-learning.html"
+        }
+      ]
+    },
+    {
       "course": "Basic Programming 2025/2026",
       "notes": [
         {
