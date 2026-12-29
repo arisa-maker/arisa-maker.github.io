@@ -3,3 +3,7 @@ defaults:
       path: "courses"
     values:
       layout: course
+  - scope:
+      path: "machine-learning.md"
+    values:
+      layout: videos

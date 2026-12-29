@@ -1,0 +1,44 @@
+---
+layout: course
+---
+<style>
+.toc{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 8px;font-size:14px}
+.v{display:grid;grid-template-columns:260px minmax(0,1fr);gap:6px 20px;padding:16px 0;border-top:1px solid var(--line)}
+.v h3{font-size:16px;line-height:1.4;margin:0 0 4px}
+.v .txt p{margin:0}
+.thumb{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;background:#222;cursor:pointer;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb::after{content:"";position:absolute;inset:0;margin:auto;width:52px;height:36px;border-radius:8px;background:var(--bar) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 36'%3E%3Cpath d='M21 10l13 8-13 8z' fill='%23fff'/%3E%3C/svg%3E")}
+.thumb:focus-visible{outline:3px solid var(--bar);outline-offset:2px}
+.v iframe,.v video{width:100%;aspect-ratio:16/9;border:0;display:block;background:#000}
+.v.open,.v.plain{grid-template-columns:minmax(0,1fr)}
+@media(max-width:600px){.v{grid-template-columns:minmax(0,1fr)}}
+</style>
+{% if page.intro and page.intro != "" %}<p>{{ page.intro | escape | newline_to_br }}</p>{% endif %}
+{% capture list %}{% for t in page.topics %}{% capture items %}{% for v in t.videos %}{% assign src = v.file %}{% if src == nil or src == "" %}{% assign src = v.link %}{% endif %}{% if src and src != "" %}
+<article class="v plain" data-link="{{ src | escape }}" data-poster="{{ v.poster | escape }}">
+<div class="txt"><h3><a href="{{ src | escape }}">{{ v.title | escape }}</a>{% if v.duration and v.duration != "" %} <span class="small">· {{ v.duration | escape }}</span>{% endif %}</h3>{% if v.summary and v.summary != "" %}<p>{{ v.summary | escape | newline_to_br }}</p>{% endif %}</div>
+</article>{% endif %}{% endfor %}{% endcapture %}{% if items contains "<article" %}
+<section class="topic" id="topik-{{ forloop.index }}"><h2>{{ t.name | escape }}</h2>{{ items }}</section>{% endif %}{% endfor %}{% endcapture %}
+{% if list contains "<article" %}<nav class="toc" aria-label="Topics"></nav>
+{{ list }}{% else %}<p class="small">Videos coming soon.</p>{% endif %}
+<script>
+(()=>{
+const toc=document.querySelector('.toc'),S=document.querySelectorAll('.topic');
+if(toc)S.length>1?S.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.textContent=s.querySelector('h2').textContent+' ('+s.querySelectorAll('.v').length+')';toc.append(a)}):toc.remove();
+document.querySelectorAll('.v').forEach(v=>{
+const u=v.dataset.link;let m,img=v.dataset.poster,src,own=/\.(mp4|webm|m4v|mov)$/i.test(u);
+if(own)src=u;else
+if(m=u.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([\w-]{11})/)){img=img||'https://i.ytimg.com/vi/'+m[1]+'/mqdefault.jpg';src='https://www.youtube-nocookie.com/embed/'+m[1]+'?autoplay=1&rel=0'}
+else if(m=u.match(/drive\.google\.com\/(?:file\/d\/|open\?id=)([\w-]+)/)){img=img||'https://drive.google.com/thumbnail?id='+m[1]+'&sz=w400';src='https://drive.google.com/file/d/'+m[1]+'/preview'}
+else return;
+const t=v.querySelector('h3 a').textContent,b=document.createElement('button');
+b.className='thumb';b.type='button';b.setAttribute('aria-label','Play: '+t);
+if(img){const i=new Image();i.loading='lazy';i.alt='';i.onerror=()=>i.remove();i.src=img;b.append(i)}
+b.onclick=()=>{
+if(own){document.querySelectorAll('.v video').forEach(o=>o.pause());const f=document.createElement('video');f.controls=f.autoplay=f.playsInline=true;if(img)f.poster=img;f.src=src;f.setAttribute('aria-label',t);v.classList.add('open');b.replaceWith(f);f.focus();return}
+const f=document.createElement('iframe');f.src=src;f.title=t;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';v.classList.add('open');b.replaceWith(f);f.focus()};
+v.prepend(b);v.classList.remove('plain');
+});
+})();
+</script>

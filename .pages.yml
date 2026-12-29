@@ -161,3 +161,47 @@ content:
       - name: body
         label: Isi halaman
         type: rich-text
+  - name: machine_learning
+    label: Video Machine Learning
+    type: file
+    path: machine-learning.md
+    fields:
+      - name: title
+        label: Judul halaman
+        type: string
+      - name: intro
+        label: Pengantar (boleh kosong)
+        type: text
+      - name: topics
+        label: Topik
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: name
+            label: Nama topik
+            type: string
+          - name: videos
+            label: Video
+            type: object
+            list:
+              collapsible: true
+            fields:
+              - name: title
+                label: Judul video
+                type: string
+              - name: duration
+                label: Durasi (mis. 1:33)
+                type: string
+              - name: file
+                label: File video (.mp4)
+                type: file
+              - name: poster
+                label: Gambar sampul
+                type: image
+              - name: link
+                label: Atau link YouTube / Google Drive (jika tidak ada file)
+                type: string
+              - name: summary
+                label: Ringkasan singkat
+                type: text
